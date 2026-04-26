@@ -1,0 +1,32 @@
+{
+  "name": "Chao Baan",
+  "tagline": "Authentic Thai street food, a St. Louis favorite",
+  "about": "Welcome to Chao Baan, your neighborhood spot for genuine Thai street food right here in St. Louis. We're a family-owned restaurant passionate about sharing the vibrant flavors and warm hospitality of Thailand with our community. From our kitchen to your table, we pour our heart into every dish, using fresh ingredients and traditional recipes. Come experience a taste of home, St. Louis style.",
+  "services": [
+    {
+      "name": "Authentic Thai Curries",
+      "description": "Savor our rich and aromatic curries, slow-simmered with fresh herbs, spices, and your choice of protein."
+    },
+    {
+      "name": "Spicy Noodle Dishes",
+      "description": "Dive into our bold noodle creations, featuring authentic Thai flavors that pack a delicious punch."
+    },
+    {
+      "name": "Fresh Spring Rolls",
+      "description": "Enjoy light and refreshing spring rolls, perfect as an appetizer or a healthy, flavorful snack."
+    }
+  ],
+  "phone": "",
+  "address": "",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#8a1d06",
+    "accent": "#443b58"
+  },
+  "recommended_domain": "chaobaan.us",
+  "template": "bold"
+}
